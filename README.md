@@ -1,2 +1,3 @@
-# ANDROID-POS
-Cash register android app
+# ANDROID-POS 0.1 prototype
+Native Android Java, offline SQLite. Inspired by NTS-3000 manual registration, PLU, department selling and reports. Upload all contents (including hidden .github directory) to repository root; Actions > Build POS APK > Run workflow; download artifact after successful build.
+Create PLU via PLU setup; enter code then PLU; quantity before code via Qty ×; enter cash received then Cash / Enter. Card / UPI records payment only, does not process or verify payment. Discount is a fixed currency amount. Hold is one in-memory bill, lost on process termination. Product setup replaces stock and product data. No authentication, tax, refunds, printer, backup, persistent held bills, X/Z reports or hardware integrations yet. Do not use for live accounting before testing. Build and device tests not performed in this environment.
